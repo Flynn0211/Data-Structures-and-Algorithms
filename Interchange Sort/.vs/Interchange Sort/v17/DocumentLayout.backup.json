@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Interchange Sort\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E225A4-D100-4190-9147-6A4925EFE862}|Interchange Sort\\Interchange Sort.vcxproj|C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Interchange Sort\\Interchange Sort\\Interchange Sort.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E5E225A4-D100-4190-9147-6A4925EFE862}|Interchange Sort\\Interchange Sort.vcxproj|solutionrelative:Interchange Sort\\Interchange Sort.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Interchange Sort.cpp",
+              "DocumentMoniker": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Interchange Sort\\Interchange Sort\\Interchange Sort.cpp",
+              "RelativeDocumentMoniker": "Interchange Sort\\Interchange Sort.cpp",
+              "ToolTip": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Interchange Sort\\Interchange Sort\\Interchange Sort.cpp",
+              "RelativeToolTip": "Interchange Sort\\Interchange Sort.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-04T15:48:26.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

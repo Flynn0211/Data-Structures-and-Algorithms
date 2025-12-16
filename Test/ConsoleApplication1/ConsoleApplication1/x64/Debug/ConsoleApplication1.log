@@ -1,0 +1,5 @@
+﻿  ConsoleApplication1.cpp
+C:\Users\tuana\OneDrive\Máy tính\Cau Truc Du Lieu\Test\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(24,27): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\tuana\OneDrive\Máy tính\Cau Truc Du Lieu\Test\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(26,27): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\tuana\OneDrive\Máy tính\Cau Truc Du Lieu\Test\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(26,22): warning C4305: 'argument': truncation from 'double' to 'float'
+  ConsoleApplication1.vcxproj -> C:\Users\tuana\OneDrive\Máy tính\Cau Truc Du Lieu\Test\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Cau 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4911B729-D989-4710-9F48-F8B416FBE17E}|Cau 2\\Cau 2.vcxproj|C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Cau 2\\Cau 2\\Cau 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4911B729-D989-4710-9F48-F8B416FBE17E}|Cau 2\\Cau 2.vcxproj|solutionrelative:Cau 2\\Cau 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cau 2.cpp",
+              "DocumentMoniker": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Cau 2\\Cau 2\\Cau 2.cpp",
+              "RelativeDocumentMoniker": "Cau 2\\Cau 2.cpp",
+              "ToolTip": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Cau 2\\Cau 2\\Cau 2.cpp",
+              "RelativeToolTip": "Cau 2\\Cau 2.cpp",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-05T11:23:03.836Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Bai3-LeDuongTuanAnh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B2B7319-F14E-4C71-9311-53F71E84DC49}|Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.vcxproj|C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B2B7319-F14E-4C71-9311-53F71E84DC49}|Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.vcxproj|solutionrelative:Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bai3-LeDuongTuanAnh.cpp",
+              "DocumentMoniker": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.cpp",
+              "RelativeDocumentMoniker": "Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.cpp",
+              "ToolTip": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\ThucHanhCauTrucDuLieu\\Buoi 3\\Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.cpp",
+              "RelativeToolTip": "Bai3-LeDuongTuanAnh\\Bai3-LeDuongTuanAnh.cpp",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-30T07:02:42.011Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

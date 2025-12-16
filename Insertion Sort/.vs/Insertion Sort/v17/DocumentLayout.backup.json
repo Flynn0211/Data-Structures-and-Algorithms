@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Insertion Sort\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3B99A6-A35D-4B8E-8702-A01FBDD08F57}|Insertion Sort\\Insertion Sort.vcxproj|C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Insertion Sort\\Insertion Sort\\Insertion Sort.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB3B99A6-A35D-4B8E-8702-A01FBDD08F57}|Insertion Sort\\Insertion Sort.vcxproj|solutionrelative:Insertion Sort\\Insertion Sort.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Insertion Sort.cpp",
+              "DocumentMoniker": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Insertion Sort\\Insertion Sort\\Insertion Sort.cpp",
+              "RelativeDocumentMoniker": "Insertion Sort\\Insertion Sort.cpp",
+              "ToolTip": "C:\\Users\\tuana\\OneDrive\\M\u00E1y t\u00EDnh\\Cau Truc Du Lieu\\Insertion Sort\\Insertion Sort\\Insertion Sort.cpp",
+              "RelativeToolTip": "Insertion Sort\\Insertion Sort.cpp",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-11T11:43:48.923Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
